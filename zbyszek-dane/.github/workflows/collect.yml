@@ -1,0 +1,46 @@
+name: Zbyszek kolektor
+
+on:
+  schedule:
+    - cron: "7 * * * *"     # co godzine, 7 minut po pelnej (Blizzard odswieza dane okolo :02)
+  workflow_dispatch:         # przycisk "Run workflow" do recznego uruchomienia
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kolektor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Stan poprzedniej migawki (do liczenia sprzedazy) trzymamy w pamieci podrecznej,
+      # nie w repozytorium, zeby nie puchlo.
+      - uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: stan-${{ github.run_id }}
+          restore-keys: stan-
+      - name: Pobierz migawke
+        env:
+          BLIZZ_CLIENT_ID: ${{ secrets.BLIZZ_CLIENT_ID }}
+          BLIZZ_CLIENT_SECRET: ${{ secrets.BLIZZ_CLIENT_SECRET }}
+        run: python collect.py
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: state
+          key: stan-${{ github.run_id }}
+      - name: Zapisz dane w repozytorium
+        run: |
+          git config user.name "zbyszek-kolektor"
+          git config user.email "zbyszek-kolektor@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "dane $(date -u +%Y-%m-%dT%H:%MZ)" && git push)

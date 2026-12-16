@@ -1,0 +1,15 @@
+# zbyszek-dane
+
+Kolektor cen z aukcji WoW Forever dla addonu Zbyszek. Zrodlo: oficjalne API Blizzarda
+(`dynamic-forever-eu`, ruleset 1 = PvP, dom 113 = Horda PvP; potwierdzone porownaniem z gra 16.12.2026).
+
+- `collect.py`: co godzine dopisuje do `data/RRRR-MM-DD.csv` jeden wiersz na towar
+  (ts, item, min, market, units, listings, sold). Ceny w miedziakach za sztuke.
+- `.github/workflows/collect.yml`: uruchamia kolektor co godzine na GitHub Actions.
+- `build_addon.py`: z plikow `data/` buduje `Dane.lua` dla addonu.
+- `probe.py`, `probe2.py`: testy polaczenia.
+
+Sekrety repozytorium (Settings > Secrets and variables > Actions): `BLIZZ_CLIENT_ID`, `BLIZZ_CLIENT_SECRET`.
+
+Uwagi: `sold` to przyblizenie (anulowana aukcja wyglada jak sprzedana). Zbierane sa tylko
+towary w stackach (commodities). Blizzard nie dokumentuje tych adresow, moga sie zmienic.
