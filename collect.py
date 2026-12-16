@@ -28,7 +28,9 @@ API = f"https://{REGION}.api.blizzard.com"
 TOKEN_URL = "https://oauth.battle.net/token"
 DATA_DIR = "data"
 STATE_PATH = os.path.join("state", "prev.json.gz")
-FIELDS = ["ts", "item", "min", "market", "units", "listings", "sold"]
+# posted: sztuki w nowych aukcjach od poprzedniej migawki, newl: liczba nowych aukcji.
+# To miara, jak czesto dany towar jest wystawiany (wazne przy wyborze towaru na przynete).
+FIELDS = ["ts", "item", "min", "market", "units", "listings", "sold", "posted", "newl"]
 # Znikniecie aukcji z takim czasem do konca to raczej sprzedaz niz wygasniecie.
 NOT_EXPIRING = {"MEDIUM", "LONG", "VERY_LONG"}
 
@@ -125,6 +127,17 @@ def estimate_sold(prev, cur):
     return sold
 
 
+def estimate_posted(prev, cur):
+    """Nowe aukcje od poprzedniej migawki: {item: [sztuki, liczba aukcji]}."""
+    posted = {}
+    for aid, (iid, qty, _) in cur.items():
+        if aid not in prev:
+            entry = posted.setdefault(iid, [0, 0])
+            entry[0] += qty
+            entry[1] += 1
+    return posted
+
+
 def load_state(path=STATE_PATH):
     try:
         with gzip.open(path, "rt", encoding="utf-8") as f:
@@ -146,7 +159,7 @@ def parse_modified(value):
         return int(datetime.now(timezone.utc).timestamp())
 
 
-def append_rows(ts, summary, sold, data_dir=DATA_DIR):
+def append_rows(ts, summary, sold, data_dir=DATA_DIR, posted=None):
     os.makedirs(data_dir, exist_ok=True)
     day = datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%d")
     path = os.path.join(data_dir, day + ".csv")
@@ -157,7 +170,11 @@ def append_rows(ts, summary, sold, data_dir=DATA_DIR):
             w.writerow(FIELDS)
         for iid in sorted(summary):
             s = summary[iid]
-            w.writerow([ts, iid, s["min"], s["market"], s["units"], s["listings"], sold.get(iid, 0)])
+            row = [ts, iid, s["min"], s["market"], s["units"], s["listings"], sold.get(iid, 0)]
+            if posted is not None:
+                p = posted.get(iid, (0, 0))
+                row += [p[0], p[1]]
+            w.writerow(row)
     return path
 
 
@@ -177,7 +194,8 @@ def run(client_id, secret, opener=urllib.request.urlopen, data_dir=DATA_DIR, sta
     # sprzedaz liczymy tylko, gdy poprzednia migawka jest sprzed najwyzej 3 godzin
     fresh = prev and state.get("ts") and ts - state["ts"] <= 3 * 3600
     sold = estimate_sold(prev, cur) if fresh else {}
-    path = append_rows(ts, summary, sold, data_dir)
+    posted = estimate_posted(prev, cur) if fresh else None
+    path = append_rows(ts, summary, sold, data_dir, posted)
     save_state({"modified": modified, "ts": ts, "auctions": cur}, state_path)
     return (f"Zapisano {len(summary)} towarow ({len(auctions)} ofert) do {path}, migawka {modified}; "
             f"sprzedaz {'policzona' if fresh else 'pominieta (brak swiezej poprzedniej migawki)'}.")
