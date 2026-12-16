@@ -44,3 +44,14 @@ jobs:
           git config user.email "zbyszek-kolektor@users.noreply.github.com"
           git add data
           git diff --cached --quiet || (git commit -m "dane $(date -u +%Y-%m-%dT%H:%MZ)" && git push)
+      # Gotowy plik dla addonu: budowany tutaj i wystawiany pod stalym adresem (wydanie "dane"),
+      # zeby gracz nie potrzebowal ani gita, ani Pythona. Plik w wydaniu jest podmieniany,
+      # wiec repozytorium od tego nie rosnie.
+      - name: Zbuduj plik dla addonu
+        run: python build_addon.py --out publish/Dane.lua
+      - name: Opublikuj plik dla addonu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view dane >/dev/null 2>&1 || gh release create dane --title "Dane dla addonu Zbyszek" --notes "Plik Dane.lua odswiezany co godzine. Pobiera go Aktualizuj-dane.bat z folderu addonu."
+          gh release upload dane publish/Dane.lua --clobber

@@ -17,6 +17,42 @@ import time
 MIN_DAYS_PER_HOUR = 3      # ile roznych dni musi miec godzina, zeby trafic do profilu
 MIN_HOURS_IN_PROFILE = 12  # ile godzin doby musi byc pokrytych, zeby podac pory dnia
 
+# Mapa godzin tygodnia: 168 znakow, pole = dzien tygodnia UTC (pon = 0) * 24 + godzina UTC.
+# Znak mowi, o ile procent cena w tym polu odbiega od sredniej towaru: '.' = brak pomiaru,
+# HW_ALPHABET[17] = srednia, kazdy krok to 1 procent, zakres od -17 do +17 procent.
+HW_ALPHABET = "0123456789abcdefghijklmnopqrstuvwxy"
+HW_MID = 17
+HW_MIN_CELLS = 6           # ile pol musi miec pomiar, zeby mapa trafila do pliku
+HW_MARKET_MIN_UNITS = 300  # towary liczone do mapy calego rynku
+
+
+def hour_week(samples, now, days=28):
+    """Zwraca (lista 168 wartosci wzglednych albo None, liczba pol z pomiarem)."""
+    cells = {}
+    for s in samples:
+        if s[0] < now - days * 86400 or s[2] <= 0:
+            continue
+        tm = time.gmtime(s[0])
+        cells.setdefault(tm.tm_wday * 24 + tm.tm_hour, []).append(s[2])
+    if not cells:
+        return None, 0
+    means = {k: statistics.mean(v) for k, v in cells.items()}
+    base = statistics.mean(means.values())
+    if base <= 0:
+        return None, 0
+    return [means[k] / base if k in means else None for k in range(168)], len(means)
+
+
+def encode_hw(rel):
+    out = []
+    for v in rel:
+        if v is None:
+            out.append(".")
+        else:
+            step = int(round((v - 1) * 100))
+            out.append(HW_ALPHABET[max(0, min(len(HW_ALPHABET) - 1, HW_MID + step))])
+    return "".join(out)
+
 
 def load(data_dir, days):
     """Wiersze: ts, item, min, market, units, listings, sold[, posted, newl].
@@ -70,6 +106,10 @@ def analyse(samples, now):
             sell = max(means, key=means.get)
             buy = min(means, key=means.get)
             out.update({"sh": sell, "bh": buy, "hi": round(means[sell] / base, 3), "lw": round(means[buy] / base, 3)})
+    rel, filled = hour_week(samples, now)
+    if rel and filled >= HW_MIN_CELLS:
+        out["_rel"] = rel
+        out["hw"] = '"' + encode_hw(rel) + '"'
     return out
 
 
@@ -78,6 +118,9 @@ def to_lua(items, meta):
              "ZbyszekData = {",
              f"  generated = {meta['generated']}, house = {meta['house']}, days = {meta['days']}, "
              f"snapshots = {meta['snapshots']},",
+             "  -- hw: mapa godzin tygodnia (168 znakow, opis w build_addon.py); market_hw: to samo dla calego rynku,",
+             "  -- market_hwn: ile towarow zlozylo sie na dane pole (cyfra, 9 = dziewiec lub wiecej)",
+             f"  market_hw = \"{meta.get('market_hw', '')}\", market_hwn = \"{meta.get('market_hwn', '')}\",",
              "  -- m: wartosc rynkowa, lo: najnizsza cena, med: mediana z 7 dni, u: sztuk na aukcji,",
              "  -- ml: typowa najnizsza cena (mediana najnizszych cen z 7 dni), podstawa wyceny odsprzedazy,",
              "  -- s: szacowana sprzedaz na dzien, t: czas migawki, n: liczba pomiarow,",
@@ -86,7 +129,7 @@ def to_lua(items, meta):
              "  items = {"]
     for iid in sorted(items):
         d = items[iid]
-        body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "ml", "u", "s", "p", "pl", "t", "n", "sh", "bh", "hi", "lw") if k in d)
+        body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "ml", "u", "s", "p", "pl", "t", "n", "sh", "bh", "hi", "lw", "hw") if k in d)
         lines.append(f"    [{iid}]={{{body}}},")
     lines += ["  },", "}", ""]
     return "\n".join(lines)
@@ -99,7 +142,20 @@ def build(data_dir="data", days=30, house=113, now=None):
     # tylko towary widziane w ostatniej dobie
     items = {iid: d for iid, d in items.items() if d["t"] >= now - 86400}
     snapshots = len({s[0] for v in rows.values() for s in v})
-    return to_lua(items, {"generated": now, "house": house, "days": nfiles, "snapshots": snapshots}), len(items)
+    # mapa calego rynku: srednia z map towarow o duzej podazy (kazdy towar wazy tyle samo)
+    sums, counts = [0.0] * 168, [0] * 168
+    for d in items.values():
+        rel = d.get("_rel")
+        if rel and d["u"] >= HW_MARKET_MIN_UNITS:
+            for k, v in enumerate(rel):
+                if v is not None:
+                    sums[k] += v
+                    counts[k] += 1
+    market = [sums[k] / counts[k] if counts[k] else None for k in range(168)]
+    meta = {"generated": now, "house": house, "days": nfiles, "snapshots": snapshots,
+            "market_hw": encode_hw(market) if any(counts) else "",
+            "market_hwn": "".join(str(min(9, c)) for c in counts) if any(counts) else ""}
+    return to_lua(items, meta), len(items)
 
 
 def main():
