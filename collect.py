@@ -60,25 +60,16 @@ def item_id(auction):
 
 
 def market_value(tiers):
-    """Wartosc rynkowa z listy (cena za sztuke, ilosc).
+    """Wartosc rynkowa z listy (cena za sztuke, ilosc): srednia wazona z najtanszych 15% sztuk.
 
-    Srednia wazona z najtanszych 15% sztuk. Wczesniej odrzuca przynety: sztuki ponizej
-    polowy mediany, o ile stanowia mniej niz 2% calej podazy (np. 1 sztuka za 30c).
+    Pojedyncza przyneta (1 sztuka za grosze) prawie jej nie rusza, bo liczy sie waga ilosci.
+    Uwaga: przy towarach, gdzie wiekszosc podazy to zawyzona "sciana", ta wartosc jest
+    zawyzona. Dlatego addon do wyceny odsprzedazy bierze typowa NAJNIZSZA cene (ml).
     """
     tiers = sorted((p, q) for p, q in tiers if p and p > 0 and q and q > 0)
     total = sum(q for _, q in tiers)
     if total == 0:
         return 0
-    acc, median = 0, tiers[-1][0]
-    for p, q in tiers:
-        acc += q
-        if acc * 2 >= total:
-            median = p
-            break
-    cheap = sum(q for p, q in tiers if p < median * 0.5)
-    if 0 < cheap < total * 0.02:
-        tiers = [(p, q) for p, q in tiers if p >= median * 0.5]
-        total -= cheap
     need = max(1, int(total * 0.15 + 0.5))
     taken, cost = 0, 0
     for p, q in tiers:

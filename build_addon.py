@@ -37,7 +37,9 @@ def analyse(samples, now):
     ts, low, market, units, _ = samples[-1]
     week = [s for s in samples if s[0] >= now - 7 * 86400]
     out = {"m": market, "lo": low, "u": units, "t": ts, "n": len(samples),
-           "med": int(statistics.median(s[2] for s in week)) if week else market}
+           "med": int(statistics.median(s[2] for s in week)) if week else market,
+           # typowa najnizsza cena: mediana najnizszych cen z 7 dni (odporna na przynety i "sciany")
+           "ml": int(statistics.median(s[1] for s in week)) if week else low}
     span = (week[-1][0] - week[0][0]) / 86400 if len(week) > 1 else 0
     if span >= 0.5:
         out["s"] = round(sum(s[4] for s in week) / span, 1)   # sprzedaz na dzien
@@ -66,12 +68,13 @@ def to_lua(items, meta):
              f"  generated = {meta['generated']}, house = {meta['house']}, days = {meta['days']}, "
              f"snapshots = {meta['snapshots']},",
              "  -- m: wartosc rynkowa, lo: najnizsza cena, med: mediana z 7 dni, u: sztuk na aukcji,",
+             "  -- ml: typowa najnizsza cena (mediana najnizszych cen z 7 dni), podstawa wyceny odsprzedazy,",
              "  -- s: szacowana sprzedaz na dzien, t: czas migawki, n: liczba pomiarow,",
              "  -- sh/bh: godzina UTC najwyzszej/najnizszej ceny, hi/lw: ile razy srednia (1.05 = +5%)",
              "  items = {"]
     for iid in sorted(items):
         d = items[iid]
-        body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "u", "s", "t", "n", "sh", "bh", "hi", "lw") if k in d)
+        body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "ml", "u", "s", "t", "n", "sh", "bh", "hi", "lw") if k in d)
         lines.append(f"    [{iid}]={{{body}}},")
     lines += ["  },", "}", ""]
     return "\n".join(lines)
