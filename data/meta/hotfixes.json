@@ -1,6 +1,6 @@
 {
 "entries": 1033,
-"fetched": 1797786442,
+"fetched": 1797797249,
 "items": {
 "10284": [
 {
@@ -966,12 +966,136 @@
 "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended."
 }
 ],
+"260784": [
+{
+"date": "2026-12-01",
+"kind": "name",
+"section": "Professions",
+"text": "Engineering: The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth (was incorrectly a Linen Cloak)."
+}
+],
+"260793": [
+{
+"date": "2026-12-01",
+"kind": "name",
+"section": "Professions",
+"text": "Engineering: The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth (was incorrectly a Linen Cloak)."
+}
+],
+"263509": [
+{
+"date": "2026-12-01",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour."
+},
+{
+"date": "2026-12-01",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: Skywall Souffle now only requires one Small Egg to craft."
+}
+],
+"263512": [
+{
+"date": "2026-12-01",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour."
+}
+],
 "2678": [
 {
 "date": "2026-12-01",
 "kind": "name",
 "section": "Professions",
 "text": "Cooking: Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour."
+}
+],
+"268415": [
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node)."
+},
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
+},
+{
+"date": "2026-12-11",
+"kind": "category",
+"section": "Rewards",
+"text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
+}
+],
+"268416": [
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node)."
+},
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
+},
+{
+"date": "2026-12-11",
+"kind": "category",
+"section": "Rewards",
+"text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
+}
+],
+"268417": [
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node)."
+},
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
+},
+{
+"date": "2026-12-11",
+"kind": "category",
+"section": "Rewards",
+"text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
+}
+],
+"268418": [
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node)."
+},
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
+},
+{
+"date": "2026-12-11",
+"kind": "category",
+"section": "Rewards",
+"text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
+},
+{
+"date": "2026-11-19",
+"kind": "name",
+"section": "Camping",
+"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
 }
 ],
 "2772": [
