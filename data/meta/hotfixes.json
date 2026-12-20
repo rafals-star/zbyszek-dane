@@ -1,6 +1,6 @@
 {
 "entries": 1033,
-"fetched": 1797767679,
+"fetched": 1797772048,
 "items": {
 "10284": [
 {
@@ -8,20 +8,6 @@
 "kind": "name",
 "section": "Professions",
 "text": "Cooking: Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour."
-}
-],
-"10285": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "12364": [
@@ -166,42 +152,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "13464": [
@@ -234,42 +184,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "13465": [
@@ -308,42 +222,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "13466": [
@@ -376,42 +254,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "13467": [
@@ -456,42 +298,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "13468": [
@@ -518,42 +324,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "13510": [
@@ -614,87 +384,13 @@
 ],
 "14047": [
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
 "date": "2026-12-08",
 "kind": "name",
 "section": "Professions",
 "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"14048": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"14227": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"14256": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"14341": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "14342": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
 {
 "date": "2026-12-08",
 "kind": "name",
@@ -804,34 +500,6 @@
 "text": "Alchemy: Corrected the name of “Recipe: Elixir of Greater Firepower” to “Recipe: Elixir of Holy Power”, and the elixir’s aura is now called “Holy Power”."
 }
 ],
-"2320": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"2321": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
 "2447": [
 {
 "date": "2026-12-17",
@@ -846,52 +514,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "2449": [
@@ -908,52 +534,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "2450": [
@@ -970,52 +554,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "2452": [
@@ -1032,52 +574,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "2453": [
@@ -1094,52 +594,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "246948": [
@@ -1188,42 +646,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "248822": [
@@ -1240,12 +662,6 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
@@ -1256,42 +672,6 @@
 "kind": "name",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now contains Dark Rune and Death Lotus and an increased yield of existing rare drops."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "248823": [
@@ -1318,42 +698,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "249274": [
@@ -1370,52 +714,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "249399": [
@@ -1432,67 +734,167 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
+"date": "2026-12-11",
+"kind": "category",
+"section": "Rewards",
+"text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
+}
+],
+"249424": [
+{
 "date": "2026-12-17",
 "kind": "category",
 "section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
+"text": "Reagents: Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node)."
+},
+{
+"date": "2026-12-17",
+"kind": "category",
+"section": "Professions",
+"text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
+}
+],
+"249796": [
 {
-"date": "2026-12-07",
-"kind": "category",
+"date": "2026-12-16",
+"kind": "name",
+"section": "Items",
+"text": "Hyjal Berries can now drop from Hyjal Bears and local Deadwood Furbolgs."
+}
+],
+"250067": [
+{
+"date": "2026-12-17",
+"kind": "name",
 "section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
+}
+],
+"250068": [
 {
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
+"date": "2026-12-17",
+"kind": "name",
 "section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
+}
+],
+"250069": [
 {
-"date": "2026-11-17",
-"kind": "category",
+"date": "2026-12-17",
+"kind": "name",
 "section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
+}
+],
+"250070": [
+{
+"date": "2026-12-17",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
+}
+],
+"250072": [
+{
+"date": "2026-12-17",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
+}
+],
+"250075": [
+{
+"date": "2026-12-17",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
+}
+],
+"250081": [
+{
+"date": "2026-12-17",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine."
 },
 {
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
+"date": "2026-11-23",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder, and Clam Linguine each now offer the correct Well Fed bonuses and have been recategorized in the recipe list under “Stamina Food”."
+}
+],
+"250328": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Cunning now requires 1 Gromsblood (was 2)."
+}
+],
+"250329": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of the Phalanx now requires 2 Sungrass (was 4)."
+}
+],
+"250335": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Greater Fortitude now requires 3 Sungrass (was 4)."
+}
+],
+"250336": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Wicked Regeneration now requires 1 Dreamfoil (was 2)."
+}
+],
+"250337": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of the Owl now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial)."
+}
+],
+"250338": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Sages now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial)."
+}
+],
+"250341": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Greater Mageblood Elixir now requires 2 Blindweed (was 3) and 1 Arthas’ Tears (was 2)."
+}
+],
+"250343": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Nature Power now requires 3 Golden Sansam (was 4) and 1 Sungrass (was 2)."
 }
 ],
 "2589": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-},
 {
 "date": "2026-12-01",
 "kind": "name",
@@ -1502,22 +904,10 @@
 ],
 "2592": [
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
 "date": "2026-12-08",
 "kind": "name",
 "section": "Professions",
 "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "2678": [
@@ -1542,48 +932,6 @@
 "text": "Shen’dralas: Spectral Iron Ore spawn rate increased."
 }
 ],
-"2996": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"2997": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"3182": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
 "3355": [
 {
 "date": "2026-12-17",
@@ -1598,52 +946,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3356": [
@@ -1660,52 +966,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3357": [
@@ -1722,52 +986,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3358": [
@@ -1784,52 +1006,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3369": [
@@ -1846,52 +1026,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3478": [
@@ -1924,52 +1062,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3819": [
@@ -1986,52 +1082,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3820": [
@@ -2048,52 +1102,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "3821": [
@@ -2110,148 +1122,26 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
-}
-],
-"4291": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"4305": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "4306": [
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
 "date": "2026-12-08",
 "kind": "name",
 "section": "Professions",
 "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"4337": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "4338": [
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
 "date": "2026-12-08",
 "kind": "name",
 "section": "Professions",
 "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
-}
-],
-"4339": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "4390": [
@@ -2276,52 +1166,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "5525": [
@@ -2386,52 +1234,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "785": [
@@ -2448,52 +1254,16 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
 },
 {
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
 "date": "2026-11-17",
 "kind": "name",
 "section": "Professions",
 "text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8153": [
@@ -2510,52 +1280,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8169": [
@@ -2564,20 +1292,6 @@
 "kind": "name",
 "section": "Classes",
 "text": "Druid: Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2)."
-}
-],
-"8343": [
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Holidays",
-"text": "The Feast of Winter’s Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads."
-},
-{
-"date": "2026-12-08",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
 }
 ],
 "8831": [
@@ -2594,58 +1308,16 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
 },
 {
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
 "date": "2026-11-19",
 "kind": "name",
 "section": "Races",
 "text": "Tauren: Fixed a bug that prevented Cultivation from working correctly with Purple Lotus."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8836": [
@@ -2662,52 +1334,10 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8838": [
@@ -2722,12 +1352,6 @@
 "kind": "category",
 "section": "Professions",
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
-},
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
 },
 {
 "date": "2026-12-11",
@@ -2758,42 +1382,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8839": [
@@ -2808,12 +1396,6 @@
 "kind": "category",
 "section": "Professions",
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
-},
-{
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
 },
 {
 "date": "2026-12-11",
@@ -2832,42 +1414,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8845": [
@@ -2884,12 +1430,6 @@
 "text": "Reagents: The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest."
 },
 {
-"date": "2026-12-17",
-"kind": "category",
-"section": "Professions",
-"text": "Reagents: High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus."
-},
-{
 "date": "2026-12-11",
 "kind": "name",
 "section": "Professions",
@@ -2900,42 +1440,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8846": [
@@ -2998,42 +1502,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-12-07",
-"kind": "category",
-"section": "Professions",
-"text": "Tailoring: Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta’s vendor list."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Camping",
-"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
-},
-{
-"date": "2026-11-19",
-"kind": "category",
-"section": "Races",
-"text": "Tauren: Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
-},
-{
-"date": "2026-11-17",
-"kind": "category",
-"section": "Professions",
-"text": "Herbalism: Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
-},
-{
-"date": "2026-11-10",
-"kind": "category",
-"section": "Quests",
-"text": "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
 }
 ],
 "8925": [
@@ -3091,5 +1559,6 @@
 }
 ]
 },
-"source": "https://us.forums.blizzard.com/en/wow/t/2403040.json"
+"source": "https://us.forums.blizzard.com/en/wow/t/2403040.json",
+"v": 2
 }
