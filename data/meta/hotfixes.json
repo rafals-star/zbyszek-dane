@@ -1,6 +1,6 @@
 {
 "entries": 1033,
-"fetched": 1797772048,
+"fetched": 1797786442,
 "items": {
 "10284": [
 {
@@ -892,6 +892,62 @@
 "kind": "name",
 "section": "Professions",
 "text": "Alchemy: Elixir of Nature Power now requires 3 Golden Sansam (was 4) and 1 Sungrass (was 2)."
+}
+],
+"250347": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Greater Spirit now requires 2 Arthas’ Tears (was 3)."
+}
+],
+"250348": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of the Whale now requires 2 Dreamfoil (was 3)."
+}
+],
+"250350": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of Ferocity now requires 2 Gromsblood (was 3)."
+}
+],
+"250351": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Elixir of the Grizzly now requires 2 Gromsblood (was 3)."
+}
+],
+"250937": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Major Spellblasting Potion now requires a Crystal Vial (was Imbued Vial)."
+}
+],
+"250943": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Alchemy: Major Frenzy Potion now requires 2 Plaguebloom (was 3) and a Crystal Vial (was Imbued Vial)."
+}
+],
+"250955": [
+{
+"date": "2026-12-07",
+"kind": "name",
+"section": "Items",
+"text": "Fixed an issue where Potion of Demon Slaying and Potion of Beast Slaying weren’t granting Ranged Attack Power against Demons and Beasts respectively."
 }
 ],
 "2589": [
