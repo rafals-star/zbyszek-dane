@@ -16,6 +16,7 @@ import time
 
 MIN_DAYS_PER_HOUR = 3      # ile roznych dni musi miec godzina, zeby trafic do profilu
 MIN_HOURS_IN_PROFILE = 12  # ile godzin doby musi byc pokrytych, zeby podac pory dnia
+LR_MIN_SAMPLES = 12        # ile pomiarow z ostatniej doby, zeby podac lr
 
 # Mapa godzin tygodnia: 168 znakow, pole = dzien tygodnia UTC (pon = 0) * 24 + godzina UTC.
 # Znak mowi, o ile procent cena w tym polu odbiega od sredniej towaru: '.' = brak pomiaru,
@@ -55,8 +56,8 @@ def encode_hw(rel):
 
 
 def load(data_dir, days):
-    """Wiersze: ts, item, min, market, units, listings, sold[, posted, newl].
-    Czytane po pozycji, bo starsze pliki nie maja dwoch ostatnich kolumn."""
+    """Wiersze: ts, item, min, market, units, listings, sold[, posted, newl[, relist]].
+    Czytane po pozycji, bo starsze pliki nie maja ostatnich kolumn."""
     files = sorted(glob.glob(os.path.join(data_dir, "*.csv")))[-days:]
     rows = {}
     for path in files:
@@ -67,8 +68,9 @@ def load(data_dir, days):
                 try:
                     posted = int(r[7]) if len(r) > 8 and r[7] != "" else None
                     newl = int(r[8]) if len(r) > 8 and r[8] != "" else None
+                    relist = int(r[9]) if len(r) > 9 and r[9] != "" else None
                     rows.setdefault(int(r[1]), []).append(
-                        (int(r[0]), int(r[2]), int(r[3]), int(r[4]), int(r[6] or 0), posted, newl))
+                        (int(r[0]), int(r[2]), int(r[3]), int(r[4]), int(r[6] or 0), posted, newl, relist))
                 except ValueError:
                     continue
     return rows, len(files)
@@ -82,9 +84,21 @@ def analyse(samples, now):
            "med": int(statistics.median(s[2] for s in week)) if week else market,
            # typowa najnizsza cena: mediana najnizszych cen z 7 dni (odporna na przynety i "sciany")
            "ml": int(statistics.median(s[1] for s in week)) if week else low}
+    # typowa najnizsza cena z ostatniej doby: szybciej lapie zmiane rynku (np. po hotfixie)
+    day = [s for s in samples if s[0] >= now - 86400]
+    if len(day) >= LR_MIN_SAMPLES:
+        out["lr"] = int(statistics.median(s[1] for s in day))
     span = (week[-1][0] - week[0][0]) / 86400 if len(week) > 1 else 0
     if span >= 0.5:
-        out["s"] = round(sum(s[4] for s in week) / span, 1)   # sprzedaz na dzien
+        raw = round(sum(s[4] for s in week) / span, 1)
+        out["s"] = raw                                          # sprzedaz na dzien
+        # ostrozniej: bez sztuk wycofanych i wystawionych ponownie (kolumna relist). Liczone
+        # tylko z pomiarow, ktore te kolumne maja, i tylko gdy pokrywaja co najmniej pol doby.
+        clean = [s for s in week if s[7] is not None]
+        cspan = (clean[-1][0] - clean[0][0]) / 86400 if len(clean) > 1 else 0
+        if cspan >= 0.5:
+            out["s"] = round(sum(max(0, s[4] - s[7]) for s in clean) / cspan, 1)
+            out["sx"] = round(sum(s[4] for s in clean) / cspan, 1)   # surowo, z przestawieniami
     # jak czesto towar jest wystawiany: nowe aukcje i nowe sztuki na godzine pomiaru
     flow = [s for s in week if s[5] is not None]
     if len(flow) >= 3:
@@ -123,13 +137,16 @@ def to_lua(items, meta):
              f"  market_hw = \"{meta.get('market_hw', '')}\", market_hwn = \"{meta.get('market_hwn', '')}\",",
              "  -- m: wartosc rynkowa, lo: najnizsza cena, med: mediana z 7 dni, u: sztuk na aukcji,",
              "  -- ml: typowa najnizsza cena (mediana najnizszych cen z 7 dni), podstawa wyceny odsprzedazy,",
-             "  -- s: szacowana sprzedaz na dzien, t: czas migawki, n: liczba pomiarow,",
+             "  -- lr: typowa najnizsza cena z ostatniej doby (mediana najnizszych cen z 24 h),",
+             "  -- s: szacowana sprzedaz na dzien (bez przestawionych ofert, gdy jest sx),",
+             "  -- sx: to samo razem z ofertami wycofanymi i wystawionymi ponownie (gorna granica),",
+             "  -- t: czas migawki, n: liczba pomiarow,",
              "  -- pl: nowych aukcji na godzine, p: nowych sztuk na godzine (jak czesto towar jest wystawiany),",
              "  -- sh/bh: godzina UTC najwyzszej/najnizszej ceny, hi/lw: ile razy srednia (1.05 = +5%)",
              "  items = {"]
     for iid in sorted(items):
         d = items[iid]
-        body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "ml", "u", "s", "p", "pl", "t", "n", "sh", "bh", "hi", "lw", "hw") if k in d)
+        body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "ml", "lr", "u", "s", "sx", "p", "pl", "t", "n", "sh", "bh", "hi", "lw", "hw") if k in d)
         lines.append(f"    [{iid}]={{{body}}},")
     lines += ["  },", "}", ""]
     return "\n".join(lines)

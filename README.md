@@ -11,5 +11,7 @@ Kolektor cen z aukcji WoW Forever dla addonu Zbyszek. Zrodlo: oficjalne API Bliz
 
 Sekrety repozytorium (Settings > Secrets and variables > Actions): `BLIZZ_CLIENT_ID`, `BLIZZ_CLIENT_SECRET`.
 
-Uwagi: `sold` to przyblizenie (anulowana aukcja wyglada jak sprzedana). Zbierane sa tylko
+Uwagi: `sold` to przyblizenie (anulowana aukcja wyglada jak sprzedana). Od 20.12.2026 kolumna
+`relist` liczy sztuki, ktore zniknely i wrocily jako nowa oferta tej samej wielkosci za cene nie wyzsza
+(wycofanie i podciecie); `build_addon.py` odejmuje je od sprzedazy (`s`), a surowa liczba idzie jako `sx`. Zbierane sa tylko
 towary w stackach (commodities). Blizzard nie dokumentuje tych adresow, moga sie zmienic.

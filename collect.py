@@ -30,7 +30,9 @@ DATA_DIR = "data"
 STATE_PATH = os.path.join("state", "prev.json.gz")
 # posted: sztuki w nowych aukcjach od poprzedniej migawki, newl: liczba nowych aukcji.
 # To miara, jak czesto dany towar jest wystawiany (wazne przy wyborze towaru na przynete).
-FIELDS = ["ts", "item", "min", "market", "units", "listings", "sold", "posted", "newl"]
+# relist: sztuki z "sold", ktore najpewniej nie zostaly sprzedane, tylko wycofane i wystawione
+# ponownie (podcinanie o 1 miedziak). Prawdziwa sprzedaz to w przyblizeniu sold - relist.
+FIELDS = ["ts", "item", "min", "market", "units", "listings", "sold", "posted", "newl", "relist"]
 # Znikniecie aukcji z takim czasem do konca to raczej sprzedaz niz wygasniecie.
 NOT_EXPIRING = {"MEDIUM", "LONG", "VERY_LONG"}
 
@@ -103,21 +105,24 @@ def summarize(auctions):
 
 
 def snapshot_state(auctions):
-    """Stan do porownania z nastepna migawka: id aukcji -> [przedmiot, ilosc, czy moze wygasnac]."""
+    """Stan do porownania z nastepna migawka:
+    id aukcji -> [przedmiot, ilosc, czy moze wygasnac, cena za sztuke]."""
     state = {}
     for a in auctions:
         iid, qty = item_id(a), a.get("quantity") or 0
         if a.get("id") is None or iid is None or qty <= 0:
             continue
-        state[str(a["id"])] = [iid, qty, 0 if a.get("time_left") in NOT_EXPIRING else 1]
+        state[str(a["id"])] = [iid, qty, 0 if a.get("time_left") in NOT_EXPIRING else 1,
+                               a.get("unit_price") or 0]
     return state
 
 
 def estimate_sold(prev, cur):
     """Sztuki sprzedane miedzy migawkami, na przedmiot. Przyblizenie: anulowana aukcja
-    wyglada tak samo jak sprzedana."""
+    wyglada tak samo jak sprzedana (to poprawia estimate_relist)."""
     sold = {}
-    for aid, (iid, qty, expiring) in prev.items():
+    for aid, entry in prev.items():
+        iid, qty, expiring = entry[0], entry[1], entry[2]
         now = cur.get(aid)
         if now is None:
             if not expiring:
@@ -125,6 +130,39 @@ def estimate_sold(prev, cur):
         elif now[1] < qty:
             sold[iid] = sold.get(iid, 0) + (qty - now[1])
     return sold
+
+
+def estimate_relist(prev, cur):
+    """Sztuki, ktore zniknely z aukcji, ale najpewniej wrocily jako nowa oferta: ta sama
+    ilosc tego samego towaru, wystawiona w tej samej migawce za cene nie wyzsza (tak wyglada
+    wycofanie i podciecie o 1 miedziak). Kazda nowa oferta paruje sie z co najwyzej jedna
+    zniknieta. Gdy poprzedni stan nie ma cen (stary format), zwraca None: nie da sie ocenic."""
+    if any(len(e) < 4 for e in prev.values()):
+        return None
+    pool = {}
+    for aid, e in cur.items():
+        if aid not in prev:
+            pool.setdefault((e[0], e[1]), []).append(e[3])
+    for prices in pool.values():
+        prices.sort()
+    relist = {}
+    gone = [e for aid, e in prev.items() if aid not in cur and not e[2]]
+    # najpierw drozsze zniknięte oferty: maja najwiecej pasujacych (tanszych) nowych
+    for iid, qty, _, price in sorted(gone, key=lambda e: -e[3]):
+        prices = pool.get((iid, qty))
+        if not prices:
+            continue
+        # najdrozsza nowa oferta nie drozsza od znikajacej
+        pick = None
+        for k in range(len(prices) - 1, -1, -1):
+            if prices[k] <= price:
+                pick = k
+                break
+        if pick is None:
+            continue
+        prices.pop(pick)
+        relist[iid] = relist.get(iid, 0) + qty
+    return relist
 
 
 def estimate_posted(prev, cur):
@@ -159,7 +197,7 @@ def parse_modified(value):
         return int(datetime.now(timezone.utc).timestamp())
 
 
-def append_rows(ts, summary, sold, data_dir=DATA_DIR, posted=None):
+def append_rows(ts, summary, sold, data_dir=DATA_DIR, posted=None, relist=None):
     os.makedirs(data_dir, exist_ok=True)
     day = datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%d")
     path = os.path.join(data_dir, day + ".csv")
@@ -174,6 +212,7 @@ def append_rows(ts, summary, sold, data_dir=DATA_DIR, posted=None):
             if posted is not None:
                 p = posted.get(iid, (0, 0))
                 row += [p[0], p[1]]
+                row.append(relist.get(iid, 0) if relist is not None else "")
             w.writerow(row)
     return path
 
@@ -195,7 +234,8 @@ def run(client_id, secret, opener=urllib.request.urlopen, data_dir=DATA_DIR, sta
     fresh = prev and state.get("ts") and ts - state["ts"] <= 3 * 3600
     sold = estimate_sold(prev, cur) if fresh else {}
     posted = estimate_posted(prev, cur) if fresh else None
-    path = append_rows(ts, summary, sold, data_dir, posted)
+    relist = estimate_relist(prev, cur) if fresh else None
+    path = append_rows(ts, summary, sold, data_dir, posted, relist)
     save_state({"modified": modified, "ts": ts, "auctions": cur}, state_path)
     return (f"Zapisano {len(summary)} towarow ({len(auctions)} ofert) do {path}, migawka {modified}; "
             f"sprzedaz {'policzona' if fresh else 'pominieta (brak swiezej poprzedniej migawki)'}.")
