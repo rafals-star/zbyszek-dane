@@ -168,7 +168,8 @@ def estimate_relist(prev, cur):
 def estimate_posted(prev, cur):
     """Nowe aukcje od poprzedniej migawki: {item: [sztuki, liczba aukcji]}."""
     posted = {}
-    for aid, (iid, qty, _) in cur.items():
+    for aid, e in cur.items():
+        iid, qty = e[0], e[1]
         if aid not in prev:
             entry = posted.setdefault(iid, [0, 0])
             entry[0] += qty

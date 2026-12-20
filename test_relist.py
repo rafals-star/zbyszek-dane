@@ -19,6 +19,11 @@ cur = c.snapshot_state([
 ])
 sold = c.estimate_sold(prev, cur)
 rel = c.estimate_relist(prev, cur)
+pos = c.estimate_posted(prev, cur)
+assert pos == {100: [150, 1], 200: [10, 1], 300: [1, 1]}, pos
+# stan w starym formacie (3 pola) tez musi przejsc przez wszystkie funkcje
+old3 = {k: v[:3] for k, v in prev.items()}
+c.estimate_sold(old3, cur); c.estimate_posted(old3, cur)
 print("sold", sold, "relist", rel)
 assert sold == {100: 150 + 20 + 20, 200: 10, 300: 2}, sold
 assert rel == {100: 150, 300: 1}, rel
