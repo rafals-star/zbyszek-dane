@@ -30,6 +30,7 @@ NAMES_PATH = os.path.join(META_DIR, "names.json")
 OUT_PATH = os.path.join(META_DIR, "hotfixes.json")
 DATA_DIR = "data"
 REFRESH_SECONDS = 3 * 3600      # watek pobieramy najwyzej co 3 godziny
+MATCH_VERSION = 2               # zmiana zasad dopasowania wymusza ponowne przeliczenie
 KEEP_DAYS = 45                  # starsze wpisy nie trafiaja do pliku
 MAX_NEW_NAMES = 60              # ile brakujacych nazw najwyzej dociagac z API w jednym przebiegu
 RETRY_DAYS = 7                  # po ilu dniach ponowic nieudane pytanie o nazwe
@@ -40,11 +41,12 @@ MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august",
      "september", "october", "november", "december"], 1)}
 DATE_RE = re.compile(r"^\s*([A-Z][a-z]+)\s+(\d{1,2}),\s*(\d{4})\s*$")
-# slowa, po ktorych wpis dotyczy calej grupy towarow (podklasa z names.json)
+# Wpis dotyczy calej grupy towarow (podklasa z names.json), gdy mowi o grupie (np. "herbs")
+# i o ilosci (zbiory, dropy, dostepnosc). Tylko ziola: "cloth" i "leather" w hotfixach to
+# najczesciej rodzaj zbroi, a nie tkanina czy skora do craftu.
 CATEGORY_WORDS = [
-    (re.compile(r"\bherb(s|alism)?\b", re.I), "Herb"),
-    (re.compile(r"\bcloth\b", re.I), "Cloth"),
-    (re.compile(r"\bleather\b", re.I), "Leather"),
+    (re.compile(r"\bherbs\b", re.I),
+     re.compile(r"harvest|yield|per node|drop|availab|increas|decreas|reduc|doubl", re.I), "Herb"),
 ]
 
 
@@ -233,8 +235,8 @@ def match(entries, names, ids):
                 out.setdefault(iid, []).append({**e, "kind": "name"})
                 rest = pat.sub(" ", rest)
         # slowo kategorii liczy sie tylko poza nazwami towarow ("Silk Cloth" to nie wpis o tkaninach)
-        for word, subclass in CATEGORY_WORDS:
-            if word.search(rest):
+        for word, amount, subclass in CATEGORY_WORDS:
+            if word.search(rest) and amount.search(rest):
                 for iid, _, sub in patterns:
                     if sub == subclass and iid not in hit:
                         hit.add(iid)
@@ -251,7 +253,8 @@ def main():
     except (OSError, ValueError):
         pass
     now = int(time.time())
-    if prev.get("fetched") and now - prev["fetched"] < REFRESH_SECONDS and "--force" not in sys.argv:
+    if (prev.get("fetched") and now - prev["fetched"] < REFRESH_SECONDS and prev.get("v") == MATCH_VERSION
+            and "--force" not in sys.argv):
         print("Hotfixy: swieze, pomijam pobieranie.")
         return
     try:
@@ -275,7 +278,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"Hotfixy: API nazw niedostepne ({e}).")
     hits = match(entries, names, ids)
-    out = {"fetched": now, "source": THREAD_URL, "entries": len(entries),
+    out = {"fetched": now, "v": MATCH_VERSION, "source": THREAD_URL, "entries": len(entries),
            "items": {str(k): v for k, v in sorted(hits.items())}}
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=0, sort_keys=True)
