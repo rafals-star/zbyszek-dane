@@ -17,39 +17,65 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # Najnowszy stan galezi (a nie ten z chwili uruchomienia): gdy dwa wyzwalacze odpala sie
+      # prawie naraz (harmonogram GitHuba i cron-job.org), drugi przebieg widzi dane pierwszego.
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 10
+      # Drugi przebieg w tej samej godzinie (po odswiezeniu danych Blizzarda okolo :02) nic nie
+      # zbiera: Blizzard i tak ma te sama migawke, a dwa zapisy naraz sie gryza.
+      - name: Czy ta godzina juz zebrana
+        id: guard
+        run: |
+          last=$(git log -1 --format=%ct --grep='^dane ' 2>/dev/null)
+          now=$(date +%s)
+          since=$(( now - now % 3600 + 180 ))   # ta godzina, od :03
+          if [ -n "$last" ] && [ "$last" -ge "$since" ]; then
+            echo "Dane z tej godziny juz sa (commit sprzed $(( (now - last) / 60 )) min), pomijam."
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != '1'
         with:
           python-version: "3.12"
       # Stan poprzedniej migawki (do liczenia sprzedazy) trzymamy w pamieci podrecznej,
       # nie w repozytorium, zeby nie puchlo.
       - uses: actions/cache/restore@v4
+        if: steps.guard.outputs.skip != '1'
         with:
           path: state
           key: stan-${{ github.run_id }}
           restore-keys: stan-
       - name: Pobierz migawke
+        if: steps.guard.outputs.skip != '1'
         env:
           BLIZZ_CLIENT_ID: ${{ secrets.BLIZZ_CLIENT_ID }}
           BLIZZ_CLIENT_SECRET: ${{ secrets.BLIZZ_CLIENT_SECRET }}
         run: python collect.py
       - uses: actions/cache/save@v4
-        if: always()
+        if: always() && steps.guard.outputs.skip != '1'
         with:
           path: state
           key: stan-${{ github.run_id }}
       - name: Zapisz dane w repozytorium
+        if: steps.guard.outputs.skip != '1'
         run: |
           git config user.name "zbyszek-kolektor"
           git config user.email "zbyszek-kolektor@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || (git commit -m "dane $(date -u +%Y-%m-%dT%H:%MZ)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "dane $(date -u +%Y-%m-%dT%H:%MZ)"
+          # gdyby w miedzyczasie ktos (albo ja recznie) wypchnal zmiane: dociagnij i sprobuj jeszcze raz
+          git push || (git pull --rebase origin main && git push)
       # Gotowy plik dla addonu: budowany tutaj i wystawiany pod stalym adresem (wydanie "dane"),
       # zeby gracz nie potrzebowal ani gita, ani Pythona. Plik w wydaniu jest podmieniany,
       # wiec repozytorium od tego nie rosnie.
       - name: Zbuduj plik dla addonu
+        if: steps.guard.outputs.skip != '1'
         run: python build_addon.py --out publish/Dane.lua
       - name: Opublikuj plik dla addonu
+        if: steps.guard.outputs.skip != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
