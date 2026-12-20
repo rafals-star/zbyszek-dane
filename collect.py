@@ -250,6 +250,12 @@ def main():
         print(run(cid, secret))
     except urllib.error.HTTPError as e:
         sys.exit(f"Blad HTTP {e.code} dla {e.url.split('?')[0]}: {e.read()[:300].decode('utf-8', 'replace')}")
+    # hotfixy Blizzarda (data/meta/hotfixes.json): po zapisaniu cen, a blad tutaj niczego nie psuje
+    try:
+        import hotfixes
+        hotfixes.main()
+    except Exception as e:  # noqa: BLE001
+        print(f"Hotfixy pominiete: {e}")
 
 
 if __name__ == "__main__":

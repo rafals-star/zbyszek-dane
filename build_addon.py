@@ -8,7 +8,9 @@ oraz profil godzinowy (o ktorej godzinie UTC cena jest zwykle najnizsza i najwyz
 Godziny sa w UTC; addon sam przelicza je na czas Twojego komputera.
 """
 import argparse
+import calendar
 import csv
+import json
 import glob
 import os
 import statistics
@@ -127,7 +129,62 @@ def analyse(samples, now):
     return out
 
 
-def to_lua(items, meta):
+HOTFIX_PATH = os.path.join("data", "meta", "hotfixes.json")
+HOTFIX_PER_ITEM = 2         # ile hotfixow najwyzej na towar (najpierw te, w ktorych padla nazwa)
+HOTFIX_TEXT_MAX = 170       # dlugosc tekstu w tooltipie
+HOTFIX_MIN_SAMPLES = 6      # ile pomiarow w oknie, zeby podac cene przed/po
+
+
+def lua_str(text):
+    return '"' + text.replace("\\", "\\\\").replace('"', '\\"').replace("\n", " ").replace("\r", " ") + '"'
+
+
+def hotfix_table(rows, items, path=None):
+    """{item: [ {d, t, k, b, a}, ... ]}: hotfixy dotyczace towaru i cena przed/po.
+    b: mediana najnizszych cen z 2 dni przed dniem hotfixu, a: z dni 1-3 po nim."""
+    try:
+        with open(path or HOTFIX_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for sid, entries in (data.get("items") or {}).items():
+        iid = int(sid)
+        if iid not in items:
+            continue
+        entries = sorted(entries, key=lambda e: (e.get("kind") != "name", e["date"]), reverse=False)
+        named = [e for e in entries if e.get("kind") == "name"]
+        named.sort(key=lambda e: e["date"], reverse=True)
+        cat = [e for e in entries if e.get("kind") != "name"]
+        cat.sort(key=lambda e: e["date"], reverse=True)
+        chosen, seen = [], set()
+        for e in named + cat:
+            key = (e["date"], e.get("kind"))
+            if key in seen and e.get("kind") != "name":
+                continue   # kilka wpisow o ziolach z jednego dnia: wystarczy jeden
+            seen.add(key)
+            chosen.append(e)
+            if len(chosen) >= HOTFIX_PER_ITEM:
+                break
+        samples = rows.get(iid, [])
+        res = []
+        for e in chosen:
+            day = calendar.timegm(time.strptime(e["date"], "%Y-%m-%d"))
+            before = [s[1] for s in samples if day - 2 * 86400 <= s[0] < day and s[1] > 0]
+            after = [s[1] for s in samples if day + 86400 <= s[0] < day + 4 * 86400 and s[1] > 0]
+            text = e["text"] if len(e["text"]) <= HOTFIX_TEXT_MAX else e["text"][:HOTFIX_TEXT_MAX - 3].rstrip() + "..."
+            h = {"d": e["date"], "t": text, "k": 1 if e.get("kind") == "name" else 0}
+            if len(before) >= HOTFIX_MIN_SAMPLES:
+                h["b"] = int(statistics.median(before))
+            if len(after) >= HOTFIX_MIN_SAMPLES:
+                h["a"] = int(statistics.median(after))
+            res.append(h)
+        if res:
+            out[iid] = res
+    return out
+
+
+def to_lua(items, meta, hotfix=None):
     lines = ["-- Plik wygenerowany przez build_addon.py. Nie edytuj recznie.",
              "ZbyszekData = {",
              f"  generated = {meta['generated']}, house = {meta['house']}, days = {meta['days']}, "
@@ -148,7 +205,24 @@ def to_lua(items, meta):
         d = items[iid]
         body = ",".join(f"{k}={d[k]}" for k in ("m", "lo", "med", "ml", "lr", "u", "s", "sx", "p", "pl", "t", "n", "sh", "bh", "hi", "lw", "hw") if k in d)
         lines.append(f"    [{iid}]={{{body}}},")
-    lines += ["  },", "}", ""]
+    lines.append("  },")
+    if hotfix:
+        lines += ["  -- hotfix: hotfixy Blizzarda dotyczace towaru (d: data, t: tresc po angielsku,",
+                  "  -- k: 1 = nazwa towaru padla w tekscie, 0 = wpis o calej grupie, np. ziolach;",
+                  "  -- b/a: typowa najnizsza cena przed hotfixem i po nim, gdy sa pomiary)",
+                  "  hotfix = {"]
+        for iid in sorted(hotfix):
+            parts = []
+            for h in hotfix[iid]:
+                body = f'd={lua_str(h["d"])},t={lua_str(h["t"])},k={h["k"]}'
+                if "b" in h:
+                    body += f',b={h["b"]}'
+                if "a" in h:
+                    body += f',a={h["a"]}'
+                parts.append("{" + body + "}")
+            lines.append(f"    [{iid}]={{{','.join(parts)}}},")
+        lines.append("  },")
+    lines += ["}", ""]
     return "\n".join(lines)
 
 
@@ -172,7 +246,7 @@ def build(data_dir="data", days=30, house=113, now=None):
     meta = {"generated": now, "house": house, "days": nfiles, "snapshots": snapshots,
             "market_hw": encode_hw(market) if any(counts) else "",
             "market_hwn": "".join(str(min(9, c)) for c in counts) if any(counts) else ""}
-    return to_lua(items, meta), len(items)
+    return to_lua(items, meta, hotfix_table(rows, items)), len(items)
 
 
 def main():

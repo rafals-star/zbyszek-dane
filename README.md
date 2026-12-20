@@ -15,3 +15,9 @@ Uwagi: `sold` to przyblizenie (anulowana aukcja wyglada jak sprzedana). Od 20.12
 `relist` liczy sztuki, ktore zniknely i wrocily jako nowa oferta tej samej wielkosci za cene nie wyzsza
 (wycofanie i podciecie); `build_addon.py` odejmuje je od sprzedazy (`s`), a surowa liczba idzie jako `sx`. Zbierane sa tylko
 towary w stackach (commodities). Blizzard nie dokumentuje tych adresow, moga sie zmienic.
+
+Hotfixy: `hotfixes.py` (wolany na koncu `collect.py`, najwyzej co 3 godziny) czyta oficjalny watek
+z hotfixami na forum Blizzarda i przypisuje wpisy do towarow po angielskich nazwach z
+`data/meta/names.json` (brakujace nazwy dociaga z API przedmiotow). Wynik: `data/meta/hotfixes.json`;
+`build_addon.py` dopisuje do `Dane.lua` tabele `hotfix` z cena przed i po. Blad tutaj nie zatrzymuje
+zbierania cen. Testy: `test_relist.py`, `test_hotfixes.py`.
