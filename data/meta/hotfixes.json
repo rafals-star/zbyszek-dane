@@ -1,6 +1,6 @@
 {
 "entries": 1033,
-"fetched": 1797797249,
+"fetched": 1797811649,
 "items": {
 "10284": [
 {
@@ -1098,6 +1098,42 @@
 "text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
 }
 ],
+"274030": [
+{
+"date": "2026-12-11",
+"kind": "name",
+"section": "Professions",
+"text": "Enchanting: Disenchanting crafted raid items no longer grants a Malleable Essence of Nature."
+}
+],
+"274387": [
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup."
+},
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup.: Developers’ notes: These are not available until raids unlock, but we want to make sure this change is known, because it may influence profession choice. These were not intended to be Bind-on-Pickup."
+}
+],
+"274388": [
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup."
+},
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup.: Developers’ notes: These are not available until raids unlock, but we want to make sure this change is known, because it may influence profession choice. These were not intended to be Bind-on-Pickup."
+}
+],
 "2772": [
 {
 "date": "2026-11-17",
@@ -1110,6 +1146,36 @@
 "kind": "name",
 "section": "Quests",
 "text": "Shen’dralas: Spectral Iron Ore spawn rate increased."
+}
+],
+"279941": [
+{
+"date": "2026-11-06",
+"kind": "name",
+"section": "Professions",
+"text": "Leatherworking: Tanning Rack skill requirement lowered to 125 (was 140). This prevents it from being an obstacle to crafting various Leatherworking patterns that require 125 skill. Tanning Rack skill-ups lowered by 15 skill points to account for this."
+}
+],
+"279947": [
+{
+"date": "2026-11-19",
+"kind": "name",
+"section": "Camping",
+"text": "Seed Hybridizer has been re-enabled."
+},
+{
+"date": "2026-11-19",
+"kind": "name",
+"section": "Camping",
+"text": "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
+}
+],
+"279956": [
+{
+"date": "2026-12-18",
+"kind": "name",
+"section": "Camping",
+"text": "Camping buffs are no longer lost when a player receives a similar buff.: Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff."
 }
 ],
 "3355": [
