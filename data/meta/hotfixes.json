@@ -1,6 +1,6 @@
 {
 "entries": 1033,
-"fetched": 1797811649,
+"fetched": 1797822449,
 "items": {
 "10284": [
 {
@@ -1176,6 +1176,62 @@
 "kind": "name",
 "section": "Camping",
 "text": "Camping buffs are no longer lost when a player receives a similar buff.: Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff."
+}
+],
+"279961": [
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Cooking: Journeyman Campfire Kit now requires Cooking 90 to place, matching its recipe skill requirement (was Cooking 140)."
+}
+],
+"279965": [
+{
+"date": "2026-11-16",
+"kind": "name",
+"section": "Camping",
+"text": "The Fishing Rack now provides lures for everyone."
+},
+{
+"date": "2026-11-16",
+"kind": "name",
+"section": "Camping",
+"text": "Bloated Fish caught from the Fishing Rack effect have had their drop chance increased and their loot tables adjusted accordingly."
+},
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Fishing: Fixed a condition mismatch that sometimes caused Fishing Racks to fail to provide lures to eligible players."
+},
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Fishing: Developers’ notes: We are aware there are other ongoing issues with the Fishing Rack, including other situations that result in “There is no loot” errors."
+}
+],
+"279979": [
+{
+"date": "2026-12-17",
+"kind": "name",
+"section": "Camping",
+"text": "Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff."
+}
+],
+"279985": [
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Enchanting: Arcane Salvager now requires the Runed Golden Rod tool to craft (was Runed Truesilver Rod)."
+},
+{
+"date": "2026-11-10",
+"kind": "name",
+"section": "Professions",
+"text": "Enchanting: Arcane Salvager now correctly applies its disenchanting bonus to lower-level enchanters."
 }
 ],
 "3355": [
