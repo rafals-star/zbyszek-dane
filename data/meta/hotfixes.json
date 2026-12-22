@@ -1,6 +1,6 @@
 {
-"entries": 1033,
-"fetched": 1797894448,
+"entries": 997,
+"fetched": 1797905248,
 "items": {
 "10284": [
 {
@@ -1146,14 +1146,6 @@
 "kind": "name",
 "section": "Quests",
 "text": "Shen’dralas: Spectral Iron Ore spawn rate increased."
-}
-],
-"279941": [
-{
-"date": "2026-11-06",
-"kind": "name",
-"section": "Professions",
-"text": "Leatherworking: Tanning Rack skill requirement lowered to 125 (was 140). This prevents it from being an obstacle to crafting various Leatherworking patterns that require 125 skill. Tanning Rack skill-ups lowered by 15 skill points to account for this."
 }
 ],
 "279947": [
