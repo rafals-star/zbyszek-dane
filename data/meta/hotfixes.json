@@ -1,6 +1,6 @@
 {
-"entries": 934,
-"fetched": 1798240076,
+"entries": 872,
+"fetched": 1798254449,
 "items": {
 "10284": [
 {
@@ -492,14 +492,6 @@
 "text": "Damaged Undermine Supply Crate: Now contains Dark Rune and Death Lotus and an increased yield of existing rare drops."
 }
 ],
-"21546": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Alchemy: Corrected the name of “Recipe: Elixir of Greater Firepower” to “Recipe: Elixir of Holy Power”, and the elixir’s aura is now called “Holy Power”."
-}
-],
 "2447": [
 {
 "date": "2026-12-17",
@@ -612,14 +604,6 @@
 "kind": "name",
 "section": "Professions",
 "text": "Alchemy: Distilled Firewater now requires 1 Gromsblood (was 2)."
-}
-],
-"247754": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Alchemy: Minor Arcane Elixir sell value reduced to 5 copper (was 25 copper)."
 }
 ],
 "248821": [
@@ -1106,34 +1090,6 @@
 "text": "Enchanting: Disenchanting crafted raid items no longer grants a Malleable Essence of Nature."
 }
 ],
-"274387": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup."
-},
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup.: Developers’ notes: These are not available until raids unlock, but we want to make sure this change is known, because it may influence profession choice. These were not intended to be Bind-on-Pickup."
-}
-],
-"274388": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup."
-},
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Engineering: Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup.: Developers’ notes: These are not available until raids unlock, but we want to make sure this change is known, because it may influence profession choice. These were not intended to be Bind-on-Pickup."
-}
-],
 "2772": [
 {
 "date": "2026-11-17",
@@ -1170,14 +1126,6 @@
 "text": "Camping buffs are no longer lost when a player receives a similar buff.: Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff."
 }
 ],
-"279961": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Cooking: Journeyman Campfire Kit now requires Cooking 90 to place, matching its recipe skill requirement (was Cooking 140)."
-}
-],
 "279965": [
 {
 "date": "2026-11-16",
@@ -1190,18 +1138,6 @@
 "kind": "name",
 "section": "Camping",
 "text": "Bloated Fish caught from the Fishing Rack effect have had their drop chance increased and their loot tables adjusted accordingly."
-},
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Fishing: Fixed a condition mismatch that sometimes caused Fishing Racks to fail to provide lures to eligible players."
-},
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Fishing: Developers’ notes: We are aware there are other ongoing issues with the Fishing Rack, including other situations that result in “There is no loot” errors."
 }
 ],
 "279979": [
@@ -1210,20 +1146,6 @@
 "kind": "name",
 "section": "Camping",
 "text": "Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff."
-}
-],
-"279985": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Enchanting: Arcane Salvager now requires the Runed Golden Rod tool to craft (was Runed Truesilver Rod)."
-},
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Enchanting: Arcane Salvager now correctly applies its disenchanting bonus to lower-level enchanters."
 }
 ],
 "3355": [
@@ -1324,14 +1246,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-}
-],
-"3478": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Blacksmithing: Coarse Grinding Stone now provides skill-ups to 90 (was 75)."
 }
 ],
 "3663": [
@@ -1438,14 +1352,6 @@
 "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended."
 }
 ],
-"4390": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Professions",
-"text": "Engineering: Iron Grenades vendor price reduced to 1 silver 25 copper (was 5 silver)."
-}
-],
 "4625": [
 {
 "date": "2026-12-17",
@@ -1504,14 +1410,6 @@
 "kind": "name",
 "section": "Professions",
 "text": "Cooking: Skywall Souffle now only requires one Small Egg to craft."
-}
-],
-"730": [
-{
-"date": "2026-11-10",
-"kind": "name",
-"section": "Quests",
-"text": "Fixed an issue where Murloc Tideskimmers would not drop the Saltwater Murloc Eyes for the quest “A Taste of the Sea”. Mmmmm, murloc eyes."
 }
 ],
 "765": [
