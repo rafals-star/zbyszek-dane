@@ -1,6 +1,6 @@
 {
-"entries": 796,
-"fetched": 1798754855,
+"entries": 762,
+"fetched": 1798765656,
 "items": {
 "10284": [
 {
@@ -1124,20 +1124,6 @@
 "kind": "name",
 "section": "Camping",
 "text": "Camping buffs are no longer lost when a player receives a similar buff.: Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff."
-}
-],
-"279965": [
-{
-"date": "2026-11-16",
-"kind": "name",
-"section": "Camping",
-"text": "The Fishing Rack now provides lures for everyone."
-},
-{
-"date": "2026-11-16",
-"kind": "name",
-"section": "Camping",
-"text": "Bloated Fish caught from the Fishing Rack effect have had their drop chance increased and their loot tables adjusted accordingly."
 }
 ],
 "279979": [
