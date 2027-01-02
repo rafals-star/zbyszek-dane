@@ -1,6 +1,6 @@
 {
-"entries": 762,
-"fetched": 1798834048,
+"entries": 720,
+"fetched": 1798848445,
 "items": {
 "10284": [
 {
@@ -1090,20 +1090,6 @@
 "text": "Enchanting: Disenchanting crafted raid items no longer grants a Malleable Essence of Nature."
 }
 ],
-"2772": [
-{
-"date": "2026-11-17",
-"kind": "name",
-"section": "Quests",
-"text": "Shen’dralas: Miners can now track “Spectral Iron Ore”."
-},
-{
-"date": "2026-11-17",
-"kind": "name",
-"section": "Quests",
-"text": "Shen’dralas: Spectral Iron Ore spawn rate increased."
-}
-],
 "279947": [
 {
 "date": "2026-11-19",
@@ -1436,12 +1422,6 @@
 "kind": "category",
 "section": "Rewards",
 "text": "Damaged Undermine Supply Crate: Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs."
-},
-{
-"date": "2026-11-17",
-"kind": "name",
-"section": "Professions",
-"text": "Herbalism: Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
 }
 ],
 "8153": [
